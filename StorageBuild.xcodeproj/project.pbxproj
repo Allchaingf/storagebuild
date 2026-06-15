@@ -7,18 +7,68 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3AC4A1022FC876F3003F2BE2 /* StorageBuildApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4A1012FC876F3003F2BE2 /* StorageBuildApp.swift */; };
-		3AC4A1042FC876F3003F2BE2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3AC4A1032FC876F3003F2BE2 /* ContentView.swift */; };
+		3A5BFA1E2FE01E0C004B8F6B /* codemagic.yaml in Resources */ = {isa = PBXBuildFile; fileRef = 3A5BFA1D2FE01E0C004B8F6B /* codemagic.yaml */; };
 		3AC4A1062FC876F5003F2BE2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AC4A1052FC876F5003F2BE2 /* Assets.xcassets */; };
 		3AC4A1092FC876F5003F2BE2 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3AC4A1082FC876F5003F2BE2 /* Preview Assets.xcassets */; };
+		BB0000010000000000000001 /* StorageBuildApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000001 /* StorageBuildApp.swift */; };
+		BB0000010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000002 /* ContentView.swift */; };
+		BB0000010000000000000003 /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000003 /* AppTheme.swift */; };
+		BB0000010000000000000004 /* StorageModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000004 /* StorageModels.swift */; };
+		BB0000010000000000000005 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000005 /* AppViewModel.swift */; };
+		BB0000010000000000000006 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000006 /* SplashView.swift */; };
+		BB0000010000000000000007 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000007 /* OnboardingView.swift */; };
+		BB0000010000000000000008 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000008 /* MainTabView.swift */; };
+		BB0000010000000000000009 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000009 /* DashboardView.swift */; };
+		BB000001000000000000000A /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000000A /* ProjectsView.swift */; };
+		BB000001000000000000000B /* AddProjectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000000B /* AddProjectView.swift */; };
+		BB000001000000000000000C /* RoomsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000000C /* RoomsView.swift */; };
+		BB000001000000000000000D /* AddRoomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000000D /* AddRoomView.swift */; };
+		BB000001000000000000000E /* StorageMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000000E /* StorageMapView.swift */; };
+		BB000001000000000000000F /* BoxesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000000F /* BoxesView.swift */; };
+		BB0000010000000000000010 /* AddBoxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000010 /* AddBoxView.swift */; };
+		BB0000010000000000000011 /* ItemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000011 /* ItemsView.swift */; };
+		BB0000010000000000000012 /* AddItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000012 /* AddItemView.swift */; };
+		BB0000010000000000000013 /* ItemDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000013 /* ItemDetailView.swift */; };
+		BB0000010000000000000014 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000014 /* SearchView.swift */; };
+		BB0000010000000000000015 /* TasksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000015 /* TasksView.swift */; };
+		BB0000010000000000000016 /* AddTaskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000016 /* AddTaskView.swift */; };
+		BB0000010000000000000017 /* MovesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000017 /* MovesView.swift */; };
+		BB0000010000000000000018 /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000018 /* ReportsView.swift */; };
+		BB0000010000000000000019 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000010000000000000019 /* SettingsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		3A5BFA1D2FE01E0C004B8F6B /* codemagic.yaml */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.yaml; path = codemagic.yaml; sourceTree = "<group>"; };
 		3AC4A0FE2FC876F3003F2BE2 /* StorageBuild.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StorageBuild.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		3AC4A1012FC876F3003F2BE2 /* StorageBuildApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageBuildApp.swift; sourceTree = "<group>"; };
-		3AC4A1032FC876F3003F2BE2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		3AC4A1052FC876F5003F2BE2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3AC4A1082FC876F5003F2BE2 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3AC4A10F2FC87706003F2BE2 /* StorageBuild.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = StorageBuild.entitlements; sourceTree = "<group>"; };
+		3AC4A1102FC8770A003F2BE2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AA0000010000000000000001 /* StorageBuildApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageBuildApp.swift; sourceTree = "<group>"; };
+		AA0000010000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000003 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		AA0000010000000000000004 /* StorageModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageModels.swift; sourceTree = "<group>"; };
+		AA0000010000000000000005 /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		AA0000010000000000000006 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000007 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000008 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000009 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		AA000001000000000000000A /* ProjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectsView.swift; sourceTree = "<group>"; };
+		AA000001000000000000000B /* AddProjectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddProjectView.swift; sourceTree = "<group>"; };
+		AA000001000000000000000C /* RoomsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomsView.swift; sourceTree = "<group>"; };
+		AA000001000000000000000D /* AddRoomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddRoomView.swift; sourceTree = "<group>"; };
+		AA000001000000000000000E /* StorageMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageMapView.swift; sourceTree = "<group>"; };
+		AA000001000000000000000F /* BoxesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoxesView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000010 /* AddBoxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddBoxView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000011 /* ItemsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemsView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000012 /* AddItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddItemView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000013 /* ItemDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemDetailView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000014 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000015 /* TasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000016 /* AddTaskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTaskView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000017 /* MovesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovesView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000018 /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsView.swift; sourceTree = "<group>"; };
+		AA0000010000000000000019 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -35,6 +85,7 @@
 		3AC4A0F52FC876F3003F2BE2 = {
 			isa = PBXGroup;
 			children = (
+				3A5BFA1D2FE01E0C004B8F6B /* codemagic.yaml */,
 				3AC4A1002FC876F3003F2BE2 /* StorageBuild */,
 				3AC4A0FF2FC876F3003F2BE2 /* Products */,
 			);
@@ -51,8 +102,33 @@
 		3AC4A1002FC876F3003F2BE2 /* StorageBuild */ = {
 			isa = PBXGroup;
 			children = (
-				3AC4A1012FC876F3003F2BE2 /* StorageBuildApp.swift */,
-				3AC4A1032FC876F3003F2BE2 /* ContentView.swift */,
+				AA0000010000000000000001 /* StorageBuildApp.swift */,
+				AA0000010000000000000002 /* ContentView.swift */,
+				AA0000010000000000000003 /* AppTheme.swift */,
+				AA0000010000000000000004 /* StorageModels.swift */,
+				AA0000010000000000000005 /* AppViewModel.swift */,
+				AA0000010000000000000006 /* SplashView.swift */,
+				AA0000010000000000000007 /* OnboardingView.swift */,
+				AA0000010000000000000008 /* MainTabView.swift */,
+				AA0000010000000000000009 /* DashboardView.swift */,
+				AA000001000000000000000A /* ProjectsView.swift */,
+				AA000001000000000000000B /* AddProjectView.swift */,
+				AA000001000000000000000C /* RoomsView.swift */,
+				AA000001000000000000000D /* AddRoomView.swift */,
+				AA000001000000000000000E /* StorageMapView.swift */,
+				AA000001000000000000000F /* BoxesView.swift */,
+				AA0000010000000000000010 /* AddBoxView.swift */,
+				AA0000010000000000000011 /* ItemsView.swift */,
+				AA0000010000000000000012 /* AddItemView.swift */,
+				AA0000010000000000000013 /* ItemDetailView.swift */,
+				AA0000010000000000000014 /* SearchView.swift */,
+				AA0000010000000000000015 /* TasksView.swift */,
+				AA0000010000000000000016 /* AddTaskView.swift */,
+				AA0000010000000000000017 /* MovesView.swift */,
+				AA0000010000000000000018 /* ReportsView.swift */,
+				AA0000010000000000000019 /* SettingsView.swift */,
+				3AC4A1102FC8770A003F2BE2 /* Info.plist */,
+				3AC4A10F2FC87706003F2BE2 /* StorageBuild.entitlements */,
 				3AC4A1052FC876F5003F2BE2 /* Assets.xcassets */,
 				3AC4A1072FC876F5003F2BE2 /* Preview Content */,
 			);
@@ -125,6 +201,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3A5BFA1E2FE01E0C004B8F6B /* codemagic.yaml in Resources */,
 				3AC4A1092FC876F5003F2BE2 /* Preview Assets.xcassets in Resources */,
 				3AC4A1062FC876F5003F2BE2 /* Assets.xcassets in Resources */,
 			);
@@ -137,8 +214,31 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3AC4A1042FC876F3003F2BE2 /* ContentView.swift in Sources */,
-				3AC4A1022FC876F3003F2BE2 /* StorageBuildApp.swift in Sources */,
+				BB0000010000000000000001 /* StorageBuildApp.swift in Sources */,
+				BB0000010000000000000002 /* ContentView.swift in Sources */,
+				BB0000010000000000000003 /* AppTheme.swift in Sources */,
+				BB0000010000000000000004 /* StorageModels.swift in Sources */,
+				BB0000010000000000000005 /* AppViewModel.swift in Sources */,
+				BB0000010000000000000006 /* SplashView.swift in Sources */,
+				BB0000010000000000000007 /* OnboardingView.swift in Sources */,
+				BB0000010000000000000008 /* MainTabView.swift in Sources */,
+				BB0000010000000000000009 /* DashboardView.swift in Sources */,
+				BB000001000000000000000A /* ProjectsView.swift in Sources */,
+				BB000001000000000000000B /* AddProjectView.swift in Sources */,
+				BB000001000000000000000C /* RoomsView.swift in Sources */,
+				BB000001000000000000000D /* AddRoomView.swift in Sources */,
+				BB000001000000000000000E /* StorageMapView.swift in Sources */,
+				BB000001000000000000000F /* BoxesView.swift in Sources */,
+				BB0000010000000000000010 /* AddBoxView.swift in Sources */,
+				BB0000010000000000000011 /* ItemsView.swift in Sources */,
+				BB0000010000000000000012 /* AddItemView.swift in Sources */,
+				BB0000010000000000000013 /* ItemDetailView.swift in Sources */,
+				BB0000010000000000000014 /* SearchView.swift in Sources */,
+				BB0000010000000000000015 /* TasksView.swift in Sources */,
+				BB0000010000000000000016 /* AddTaskView.swift in Sources */,
+				BB0000010000000000000017 /* MovesView.swift in Sources */,
+				BB0000010000000000000018 /* ReportsView.swift in Sources */,
+				BB0000010000000000000019 /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -264,11 +364,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"StorageBuild/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StorageBuild/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use your camera in this application";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -292,11 +396,15 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"StorageBuild/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = StorageBuild/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use your camera in this application";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
